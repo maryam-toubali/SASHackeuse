@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inscription Conférence</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <form id="registration-form" class="form-container">
+    <!-- Section Informations Personnelles -->
+    <section class="card">
+      <h2>Informations Personnelles</h2>
+
+      <label for="name">Nom*</label>
+      <input type="text" id="name" required>
+
+      <label for="email">Email*</label>
+      <input type="email" id="email" required>
+
+      <label for="phone">Téléphone</label>
+      <input type="tel" id="phone">
+    </section>
+
+    <!-- Section Préférences -->
+    <section class="card">
+      <h2>Préférences</h2>
+
+      <label for="session">Session préférée*</label>
+      <select id="session" required>
+        <option value="">Choisissez...</option>
+      </select>
+
+      <div class="options-box">
+        <p>Options supplémentaires</p>
+        <div id="options-container"></div>
+      </div>
+    </section>
+
+    <!-- Section Confirmation -->
+    <section class="confirmation card">
+      <h2>Confirmation</h2>
+      <button type="submit">S'inscrire</button>
+      <p id="confirmation-message"></p>
+    </section>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>

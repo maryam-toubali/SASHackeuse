@@ -1,0 +1,93 @@
+{
+  "recipes": [
+    {
+      "title": "Pizza Modifiée 🍕",
+      "ingredients": [
+        "farine",
+        "tomate",
+        "mozzarella"
+      ],
+      "steps": "Mélanger, cuire, déguster.",
+      "duration": "45 minutes",
+      "id": "1"
+    },
+    {
+      "id": "fd22",
+      "title": "Salade Marocaine",
+      "ingredients": [
+        "tomate",
+        "poivron",
+        "huile d'olive",
+        "cumin"
+      ],
+      "steps": "Couper les légumes, assaisonner, servir frais.",
+      "duration": "10 minutes"
+    },
+    {
+      "id": "6014",
+      "title": "Pizza Margherita",
+      "ingredients": [
+        "farine",
+        "tomate",
+        "mozzarella"
+      ],
+      "steps": "Mélanger, cuire, déguster.",
+      "duration": "45 minutes"
+    },
+    {
+      "id": "53df",
+      "title": "Pizza Margherita",
+      "ingredients": [
+        "farine",
+        "tomate",
+        "mozzarella"
+      ],
+      "steps": "Mélanger, cuire, déguster.",
+      "duration": "45 minutes"
+    },
+    {
+      "id": "af0d",
+      "title": "Pizza Margherita",
+      "ingredients": [
+        "farine",
+        "tomate",
+        "mozzarella"
+      ],
+      "steps": "Mélanger, cuire, déguster.",
+      "duration": "45 minutes"
+    },
+    {
+      "id": "39cb",
+      "title": "Pizza Margherita",
+      "ingredients": [
+        "farine",
+        "tomate",
+        "mozzarella"
+      ],
+      "steps": "Mélanger, cuire, déguster.",
+      "duration": "45 minutes"
+    },
+    {
+      "id": "91dc",
+      "title": "Pizza Margherita",
+      "ingredients": [
+        "farine",
+        "tomate",
+        "mozzarella"
+      ],
+      "steps": "Mélanger, cuire, déguster.",
+      "duration": "45 minutes"
+    },
+    {
+      "id": "3566",
+      "title": "Pizza Margherita",
+      "ingredients": [
+        "farine",
+        "tomate",
+        "mozzarella"
+      ],
+      "steps": "Mélanger, cuire, déguster.",
+      "duration": "45 minutes"
+    }
+  ]
+}

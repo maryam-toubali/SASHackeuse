@@ -1,0 +1,16 @@
+display: (inline/inline-block block flex) (concatener et rendre flexible)
+flex-direction (row'par defaut': 
+justify-content  _ 'horizontal'
+align-items | 'vertical' (détermine comment les éléments dans leur ensemble sont alignées à l'intérieur du conteneur)
+colomns (just vertical..)(reverse))
+flex-wrap (items prendre leur espace par defaut)
+flex-flow: column wrap (combiner flex-wrap & flex-direction)
+align-content (détermine l'espace entre les lignes)
+gap (like justify-content: space-between)
+list-style: none (style par défaut)
+
+Exercices: https://flexboxfroggy.com/#fr
+
+
+
+

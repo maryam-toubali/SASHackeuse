@@ -1,0 +1,10 @@
+Responsive design:
+@media (par défaut) ... @media screen {
+
+}
+@.. and max-width: ..px / min-width: ..px
+
+rw vw (full screan page)
+% (parent)
+rem
+em

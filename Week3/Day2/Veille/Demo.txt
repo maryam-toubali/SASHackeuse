@@ -1,0 +1,199 @@
+https://gamma.app/docs/Manipulation-des-Tableaux-en-JavaScript-cjttkduzo62gh7r
+
+demo:
+
+https://jsfiddle.net/
+
+html:
+
+<h1>Manipulation des Tableaux en JavaScript</h1>
+<p>Clique sur un bouton pour tester chaque fonction :</p>
+<div id="buttons"></div>
+<h3>Résultat :</h3>
+<pre id="output">Cliquez sur un bouton pour voir le résultat ici.</pre>
+
+
+css:
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+button {
+  margin: 5px;
+  padding: 10px;
+  font-size: 16px;
+}
+pre {
+  background-color: #f4f4f4;
+  padding: 15px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+
+js:
+
+const afficher = (resultat) => {
+  document.getElementById('output').textContent = JSON.stringify(resultat, null, 2);
+};
+
+// Fonctions de démonstration
+const demoMap = () => {
+  const nombres = [1, 2, 3];
+  afficher(nombres.map(n => n * 2));
+};
+
+const demoFilter = () => {
+  const nombres = [1, 2, 3, 4, 5];
+  afficher(nombres.filter(n => n % 2 === 0));
+};
+
+const demoReduce = () => {
+  const nombres = [1, 2, 3, 4];
+  afficher(nombres.reduce((acc, val) => acc + val, 0));
+};
+
+const demoFlat = () => {
+  const arr = [1, [2, [3, 4]]];
+  afficher(arr.flat(2));
+};
+
+const demoFlatMap = () => {
+  const arr = [1, 2, 3];
+  afficher(arr.flatMap(x => [x, x * 2]));
+};
+
+const demoFrom = () => {
+  afficher(Array.from("hello"));
+};
+
+const demoFill = () => {
+  afficher([1, 2, 3].fill(0));
+};
+
+const demoSlice = () => {
+  const fruits = ["pomme", "banane", "orange", "kiwi"];
+  afficher(fruits.slice(1, 3));
+};
+
+const demoFind = () => {
+  afficher([1, 2, 3, 4].find(n => n > 2));
+};
+
+const demoFindIndex = () => {
+  afficher(["a", "b", "c"].findIndex(l => l === "b"));
+};
+
+const demoIncludes = () => {
+  afficher(["a", "b", "c"].includes("b"));
+};
+
+const demoIndexOf = () => {
+  afficher([1, 2, 3].indexOf(2));
+};
+
+const demoLastIndexOf = () => {
+  afficher([1, 2, 3, 2].lastIndexOf(2));
+};
+
+const demoSplice = () => {
+  const arr = ["rouge", "vert", "bleu"];
+  arr.splice(1, 1, "jaune");
+  afficher(arr);
+};
+
+const demoSort = () => {
+  afficher([3, 1, 4, 2].sort((a, b) => a - b));
+};
+
+const demoReverse = () => {
+  afficher([1, 2, 3].reverse());
+};
+
+const demoCopyWithin = () => {
+  afficher([1, 2, 3, 4].copyWithin(1, 2));
+};
+
+const demoPush = () => {
+  const arr = [1, 2];
+  arr.push(3);
+  afficher(arr);
+};
+
+const demoPop = () => {
+  const arr = [1, 2, 3];
+  arr.pop();
+  afficher(arr);
+};
+
+const demoShift = () => {
+  const arr = [1, 2, 3];
+  arr.shift();
+  afficher(arr);
+};
+
+const demoUnshift = () => {
+  const arr = [2, 3];
+  arr.unshift(1);
+  afficher(arr);
+};
+
+const demoForEach = () => {
+  let result = [];
+  [1, 2, 3].forEach(n => result.push(n * 2));
+  afficher(result);
+};
+
+const demoEvery = () => {
+  afficher([2, 4, 6].every(n => n % 2 === 0));
+};
+
+const demoSome = () => {
+  afficher([1, 3, 4].some(n => n % 2 === 0));
+};
+
+const demoJoin = () => {
+  afficher(["a", "b", "c"].join("-"));
+};
+
+const demoConcat = () => {
+  afficher([1, 2].concat([3, 4]));
+};
+
+const fonctions = {
+  map: demoMap,
+  filter: demoFilter,
+  reduce: demoReduce,
+  flat: demoFlat,
+  flatMap: demoFlatMap,
+  from: demoFrom,
+  fill: demoFill,
+  slice: demoSlice,
+  find: demoFind,
+  findIndex: demoFindIndex,
+  includes: demoIncludes,
+  indexOf: demoIndexOf,
+  lastIndexOf: demoLastIndexOf,
+  splice: demoSplice,
+  sort: demoSort,
+  reverse: demoReverse,
+  copyWithin: demoCopyWithin,
+  push: demoPush,
+  pop: demoPop,
+  shift: demoShift,
+  unshift: demoUnshift,
+  forEach: demoForEach,
+  every: demoEvery,
+  some: demoSome,
+  join: demoJoin,
+  concat: demoConcat
+};
+
+const container = document.getElementById("buttons");
+Object.keys(fonctions).forEach(nom => {
+  const btn = document.createElement("button");
+  btn.textContent = nom + "()";
+  btn.onclick = fonctions[nom];
+  container.appendChild(btn);
+});
